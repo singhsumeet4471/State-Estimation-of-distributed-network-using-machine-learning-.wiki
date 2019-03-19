@@ -10,6 +10,7 @@ For data sampling following methods were used
 
 Data is sampled for low voltage electric network, and with above mentioned techniques data was sampled for different machine learning techniques.
 
+
 ## Machine Learning Techniques used are:
 Linear Regression.
 MLP
